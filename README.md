@@ -2,14 +2,6 @@
 
 Aplicación de consola para una agencia de vuelos. Permite registrar clientes y vuelos, vender varios boletos en una operación, consultar disponibilidad, anular ventas y exportar boletas. Está pensada para una persona operando una carpeta de datos local.
 
-## Hecho por
-
-**© James Rios** · [@James20i789 en GitHub](https://github.com/James20i789)
-
-Programador en desarrollo.
-
-[Instagram](https://www.instagram.com/jamechouu.rs__/) · [Facebook](https://web.facebook.com/james.alfredo.3979489/)
-
 ## Ejecutar
 
 Requiere **JDK 21** y **Apache Ant 1.10.15** o una versión posterior compatible con Java 21. También puedes abrir el proyecto Ant existente en NetBeans y seleccionar el JDK 21.
@@ -64,3 +56,21 @@ Revisión del commit `76eda56`, incluidos los siete archivos Java, la configurac
 - `test/VistaControl/FlujoAgenciaTest.java` verifica DNI, duplicados, totales exactos, sobreventa, capacidad, restricciones de eliminación, reinicio, anulación, boletas y fallos de guardado y carga.
 
 El alcance es el registro local de ventas. El proyecto conserva sus herramientas Java, NetBeans y Ant, sin dependencias externas de ejecución.
+
+## Autor
+
+<table>
+  <tr>
+    <td align="center" valign="middle" width="120">
+      <a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="92" height="92" alt="Avatar de James Rios"></a>
+    </td>
+    <td valign="middle">
+      <strong><code> JamesRios</code></strong><br>
+      Programador en desarrollo y autor de este REPOSITORIO <strong> | UnionShop Market Agency </strong>.
+      <br><br>
+      <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
+    </td>
+  </tr>
+</table>
+
+<sub>© 2026 James Rios</sub>
